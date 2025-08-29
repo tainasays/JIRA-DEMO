@@ -1,6 +1,5 @@
-Informações - DB
-
--- Criar DB "paokentin"
+teste
+-- Criar DB "paokentin" 
 
 CREATE DATABASE paokentin;
 
